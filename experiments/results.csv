@@ -1,0 +1,3 @@
+arch,gate_type,model,lambda,top1_accuracy,sparsity_pct,flop_reduction_x
+mlp,none,Baseline,0.0,42.69000001220703,0.0,1.0
+mlp,sigmoid,SelfPruning,0.1,41.849999969482425,0.0,1.0

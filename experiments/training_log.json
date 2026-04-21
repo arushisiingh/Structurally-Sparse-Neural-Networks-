@@ -1,0 +1,62 @@
+[
+  {
+    "config": "MLPBaselineNet (Dense Control)",
+    "epoch": 1,
+    "elapsed_sec": 28.54,
+    "train_loss": 1.919941,
+    "train_top1": 29.588,
+    "train_top5": 80.994,
+    "val_loss": 1.708205,
+    "val_top1": 38.05,
+    "val_top5": 87.14,
+    "sparsity_pct": 0.0,
+    "param_reduction_x": 1.0,
+    "flop_reduction_x": 1.0,
+    "lr": 0.005
+  },
+  {
+    "config": "MLPBaselineNet (Dense Control)",
+    "epoch": 2,
+    "elapsed_sec": 49.22,
+    "train_loss": 1.759788,
+    "train_top1": 35.784,
+    "train_top5": 86.048,
+    "val_loss": 1.611617,
+    "val_top1": 42.69,
+    "val_top5": 89.69,
+    "sparsity_pct": 0.0,
+    "param_reduction_x": 1.0,
+    "flop_reduction_x": 1.0,
+    "lr": 1e-06
+  },
+  {
+    "config": "MLPPruningNet [sigmoid] \u03bb=0.1",
+    "epoch": 1,
+    "elapsed_sec": 23.97,
+    "train_loss": 1.950489,
+    "train_top1": 29.3,
+    "train_top5": 81.09,
+    "val_loss": 1.736556,
+    "val_top1": 36.13,
+    "val_top5": 86.95,
+    "sparsity_pct": 0.0,
+    "param_reduction_x": 1.0,
+    "flop_reduction_x": 1.0,
+    "lr": 0.005
+  },
+  {
+    "config": "MLPPruningNet [sigmoid] \u03bb=0.1",
+    "epoch": 2,
+    "elapsed_sec": 44.78,
+    "train_loss": 1.776976,
+    "train_top1": 36.0,
+    "train_top5": 86.164,
+    "val_loss": 1.620297,
+    "val_top1": 41.85,
+    "val_top5": 88.53,
+    "sparsity_pct": 0.0,
+    "param_reduction_x": 1.0,
+    "flop_reduction_x": 1.0,
+    "lr": 1e-06
+  }
+]
